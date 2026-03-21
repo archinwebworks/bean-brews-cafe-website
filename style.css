@@ -1,0 +1,267 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+:root{
+    --color: #e7ddaa ;
+}
+.top {
+    height: 10vh;
+    display: flex;
+    gap:22vw ;
+background-color: var(--color);
+padding: 0px 7px 
+}
+
+.bar {
+    display: flex;
+    align-items: center;
+    gap: 2vw;
+    margin: 8vw 2vw;
+    font-size: 3vw;
+    font-family: "Oswald", sans-serif;
+    color: rgb(0, 0, 0);
+}
+
+.btn1 {
+    margin: 3vw 6vw;
+    background-color: transparent;
+    font-family: "Playfair Display", serif;
+    width: 27vw;
+    height: 6vh;
+    color: rgb(0, 0, 0);
+    border: solid rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.hero{
+display: flex;
+justify-content: center;
+gap: 1vw;
+background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url(Cafe.jpeg) ;
+height: 80vh;
+background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
+}
+.hero1{
+    display: flex;
+    flex-direction: column;
+     align-items: center;
+     justify-content: center;
+   text-align: center;
+     margin: 5px;
+     padding: 5px;
+  }
+.herotop{
+    font-size: 20vw;
+        color: white;
+font-family: "Playfair Display", serif;        font-weight: bold;
+
+}
+.herodown{
+    font-size: 5vw;
+    color: white;
+    font-family: "Roboto", sans-serif;
+}
+.btn2{
+    padding: 5px;
+    margin: 2px;
+    background-color: hsl(27.91deg 55.36% 54.31%);
+    border-color: hsl(27.91deg 55.36% 54.31%);
+  color:white
+}
+.about{
+    display: flex;
+}
+.aboutl{
+    background-color: var(--color);
+    background-position: top;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 60vw;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    gap:3vw;
+    padding-left: 20px ;
+
+}
+.abt{
+    margin-top:6vw;
+    font-size: 12vw;
+    font-weight: bold;
+    color:hsl(27.91deg 55.36% 54.31%);
+        font-family: "Playfair Display", serif;
+   
+    
+}
+.abt2{
+     color:hsl(27.91deg 55.36% 54.31%);
+       font-family: "Roboto", sans-serif;
+}
+.abt3{
+    color:grey;
+      font-size: 12px;
+    padding-right: 15px;
+}
+.rm{
+     color:grey;
+     text-decoration: underline;
+}
+.aboutr{
+    background-image: url(https://i.pinimg.com/736x/4d/ca/11/4dca11f74ae3c79ac4fc1c7d0493fb4e.jpg);
+    /* background-image: url(https://images.pexels.com/photos/15461841/pexels-photo-15461841/free-photo-of-photo-of-a-man-preparing-coffee.jpeg); */
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 40vw;
+}
+.menu{
+    background-color: hsl(0deg 0% 100%);
+    height:60vh;
+    padding:0px 20px;
+    
+}
+.mtop{
+    padding-top:6vw;
+    font-size: 11vw;
+    font-weight: bold;
+    color:hsl(27.91deg 55.36% 54.31%);
+    font-family: "Playfair Display", serif;
+}
+.all{
+
+ display: flex;
+ flex-direction: column;
+ height: 35vh;
+
+}
+.mm{
+        display: flex;
+    justify-content:space-between;
+    
+}
+.names{
+    display: flex;
+    justify-content: space-around;
+    font-size: 7vw;
+        color:hsl(27.91deg 55.36% 54.31%);
+
+}
+.rates{
+     display: flex;
+    justify-content: space-around;
+   font-size: 3vw;
+   color: grey;
+}
+.fm{
+    display: flex;
+    justify-content: end;
+    text-decoration: underline;
+    color: rgb(63, 125, 197);
+}
+.foot{
+    background-color: var(--color);
+    font-size: 3vw;
+    display: flex;
+    justify-content: center;
+padding: 15px;
+}
+/* Tablet: */
+@media (min-width:768px){ 
+    .top{
+        padding: 20px;
+        align-items: center;
+    }
+  .btn1{
+    font-size: 3vw;
+    }
+    .herotop{
+        font-size: 16vw;
+    }
+    .herodown{
+        font-size: 3.5vw;
+    }
+    .about{
+        height: 84vh;
+    }
+    .aboutl{
+                height: 84vh;
+
+    }
+    .abt2{
+        font-size: 3vw;
+    }
+    .menu{
+        height: 78vh;
+    }
+    .rates{
+        gap: 31vw;
+    }
+    .names{
+        gap: 15vw;
+        display: flex;
+        justify-content: center;
+    }
+    .items1{
+        transform: translateX(-6vw);
+    }
+    .all{
+        height:41vh;
+    }
+}
+/* Desktop: */
+@media (min-width: 1024px){
+    .top{
+        display: flex;
+        justify-content: space-between;
+    }
+    .bar{
+        font-size: 2vw;
+    }
+    .btn1{
+        width: 10vw;
+        font-size: 20px;
+    }
+    .hero{
+        height: 100vh;
+    }
+    .about{
+         height: 118vh;
+    }
+    .aboutl{
+        height: 118vh;
+    }
+    .abt3{
+        font-size: 20px;
+    }
+        .menu {
+        height: 105vh;
+    }
+    .mm{
+            display: flex;
+    justify-content: space-evenly;
+    }
+    .rates{
+         display: flex;
+    justify-content: space-evenly;
+    gap: 0px;
+    }
+    .names{
+            font-size: 4vw;
+ display: flex;
+    justify-content: space-evenly;
+    gap:0px
+}
+    .all {
+        height: 46vh;
+    }
+    .foot{
+        font-size: 1.5vw;
+        padding: 0px;
+    }
+}
